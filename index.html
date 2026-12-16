@@ -3,19 +3,35 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Stephen Elikem Anornu</title>
+  <title>Home | Stephen Elikem Anornu</title>
 </head>
 <body>
-  <h1>Stephen Elikem Anornu</h1>
-  <p>Hi! Welcome to my website. I am a Computer Engineering student at KNUST in Kumasi, Ghana.</p>
-  <p>I am building this website as my project for my webdevelopment class.</p>
+  <header>
+    <h2>Stephen Elikem Anornu</h2>
+    <nav>
+      <a href="index.html" class="active">Home</a> |
+      <a href="about.html">About Me</a> |
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
 
-  <h2>What I am learning</h2>
-  <ul>
-    <li><strong>HTML</strong> - the structure of a web page</li>
-    <li><strong>CSS</strong> - how to make it look nice</li>
-    <li><strong>JavaScript</strong> - how to make it interactive</li>
-  </ul>
+  <main class="container page">
+    <h1>Hi, I'm Stephen</h1>
+    <img src="images/profile.svg" alt="Profile picture of Stephen" width="180">
+    <p>I am a Computer Engineering student at KNUST in Kumasi, Ghana. This is my personal website, which I am building as my project for my webdevelopment class.</p>
 
+    <h2>What I am learning</h2>
+    <ul>
+      <li><strong>HTML</strong> - the structure of a web page</li>
+      <li><strong>CSS</strong> - how to make it look nice</li>
+      <li><strong>JavaScript</strong> - how to make it interactive</li>
+    </ul>
+
+    <p>Want to know more? Read my <a href="about.html" class="inline-link">about page</a> or send me a message on the <a href="contact.html" class="inline-link">contact page</a>.</p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Stephen Elikem Anornu</p>
+  </footer>
 </body>
 </html>
