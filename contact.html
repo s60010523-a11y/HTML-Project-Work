@@ -1,72 +1,61 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Contact | Stephen Elikem Anornu</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="css/style.css" />
-  </head>
-  <body>
-    <header class="site-header">
-      <div class="container nav-bar">
-        <a href="index.html" class="logo">Elikem<span>.</span></a>
-        <nav>
-          <ul class="nav-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="contact.html" class="active">Contact</a></li>
-          </ul>
-        </nav>
-      </div>
-    </header>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Stephen Elikem Anornu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="logo">Elikem<span>.</span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-    <main class="container page">
-      <h1>Contact Me</h1>
+  <main class="container page">
+    <h1>Contact Me</h1>
+    <p>Have a question or want to work on something together? Fill in the form below.</p>
+
+    <form action="#" method="post">
       <p>
-        Have a question or want to work on something together? Fill in the form
-        below.
+        <label for="name">Name</label><br>
+        <input type="text" id="name" name="name">
       </p>
+      <p>
+        <label for="email">Email</label><br>
+        <input type="email" id="email" name="email">
+      </p>
+      <p>
+        <label for="message">Message</label><br>
+        <textarea id="message" name="message" rows="5"></textarea>
+      </p>
+      <button type="submit">Send</button>
+    </form>
 
-      <form action="#" method="post">
-        <p>
-          <label for="name">Name</label><br />
-          <input type="text" id="name" name="name" />
-        </p>
-        <p>
-          <label for="email">Email</label><br />
-          <input type="email" id="email" name="email" />
-        </p>
-        <p>
-          <label for="message">Message</label><br />
-          <textarea id="message" name="message" rows="5"></textarea>
-        </p>
-        <button type="submit">Send</button>
-      </form>
-
-      <h2>Other ways to reach me</h2>
-      <ul>
-        <li>Email: s60010523@gmail.com</li>
+    <h2>Other ways to reach me</h2>
+    <ul>
+      <li>Email: s60010523@gmail.com</li>
         <li>Location: Kumasi, Ghana</li>
         <li>GitHub: github.com/s60010523-a11y</li>
-      </ul>
-    </main>
+    </ul>
+  </main>
 
-    <footer class="site-footer">
-      <div class="container footer-inner">
-        <p>
-          &copy; <span id="year">2026</span> Stephen Elikem Anornu. Made with
-          HTML, CSS and a bit of JavaScript.
-        </p>
-        <p class="footer-links">
-          <a href="https://github.com/" target="_blank">GitHub</a> &middot;
-          <a href="contact.html">Say hello</a>
-        </p>
-      </div>
-    </footer>
-  </body>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Stephen Elikem Anornu. Made with HTML, CSS and a bit of JavaScript.</p>
+      <p class="footer-links"><a href="https://github.com/" target="_blank">GitHub</a> &middot; <a href="contact.html">Say hello</a></p>
+    </div>
+  </footer>
+</body>
 </html>
