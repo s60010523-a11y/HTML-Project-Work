@@ -3,21 +3,31 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>About Me | Stephen Elikem Anornu</title>
+    <title>About Me | Stephen Anornu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
-    <header>
-      <h2>Stephen Elikem Anornu</h2>
-      <nav>
-        <a href="index.html">Home</a> |
-        <a href="about.html" class="active">About Me</a> |
-        <a href="contact.html">Contact</a>
-      </nav>
+    <header class="site-header">
+      <div class="container nav-bar">
+        <a href="index.html" class="logo">Stephen<span>.</span></a>
+        <nav>
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" class="active">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
     </header>
 
     <main class="container page">
       <h1>About Me</h1>
-      <img src="images/profile.svg" alt="Photo of Elikem" width="160" />
+      <img src="images/profile.svg" alt="Photo of Stephen" width="160" />
       <p>
         My name is <strong>Stephen Elikem Anornu</strong>. I am a Computer
         Engineering student at KNUST (Kwame Nkrumah University of Science and
@@ -75,7 +85,10 @@
           </tr>
           <tr>
             <td>Environmental Studies</td>
-            <td>To understand our environment and how we can inpact it as engineers</td>
+            <td>
+              To understand our environment and how we can inpact it as
+              engineers
+            </td>
           </tr>
         </tbody>
       </table>

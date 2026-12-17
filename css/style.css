@@ -1,0 +1,148 @@
+/* ==============================
+   My website - main stylesheet
+   Stephen Elikem Anornu
+   ============================== */
+
+/* colours I use everywhere */
+:root {
+  --green: #2e7d32;
+  --green-dark: #1b5e20;
+  --green-light: #e8f5e9;
+  --blue: #1e88e5;
+  --blue-dark: #1565c0;
+  --white: #ffffff;
+  --text: #1f2a24;
+  --muted: #5f6b64;
+  --heading: #1b5e20;
+  --tag-text: #1b5e20;
+  --bg: #ffffff;
+  --bg-alt: #f4faf5;
+  --card: #ffffff;
+  --border: #d6e4d8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", Arial, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.25;
+  color: var(--heading);
+}
+
+a {
+  color: var(--blue);
+}
+
+img {
+  max-width: 100%;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.page {
+  padding: 40px 0 60px;
+}
+
+/* ----- header and navigation ----- */
+.site-header {
+  background: var(--green);
+  color: var(--white);
+}
+
+.nav-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 0;
+}
+
+.logo {
+  color: var(--white);
+  text-decoration: none;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.logo span {
+  color: #90caf9;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  color: var(--white);
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+}
+
+.nav-links a:hover {
+  background: var(--green-dark);
+}
+
+.nav-links a.active {
+  background: var(--white);
+  color: var(--green);
+  font-weight: 600;
+}
+
+/* ----- tables and forms (basic) ----- */
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th,
+td {
+  border: 1px solid var(--border);
+  padding: 10px 14px;
+  text-align: left;
+}
+
+th {
+  background: var(--green-light);
+  color: var(--tag-text);
+}
+
+input,
+textarea,
+select {
+  font: inherit;
+  color: var(--text);
+  background: var(--card);
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  width: 100%;
+  max-width: 500px;
+}
+
+/* ----- footer ----- */
+footer {
+  background: var(--green-dark);
+  color: var(--green-light);
+  text-align: center;
+  padding: 18px 0;
+}
