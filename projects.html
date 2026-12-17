@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Projects | Stephen Anornu</title>
+    <title>Projects | Stephen Elikem Anornu</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link
       href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
@@ -14,9 +14,17 @@
   <body>
     <header class="site-header">
       <div class="container nav-bar">
-        <a href="index.html" class="logo">Stephen<span>.</span></a>
+        <a href="index.html" class="logo">Elikem<span>.</span></a>
+        <button
+          class="menu-btn"
+          id="menuBtn"
+          aria-label="Open menu"
+          aria-expanded="false"
+        >
+          &#9776;
+        </button>
         <nav>
-          <ul class="nav-links">
+          <ul class="nav-links" id="navLinks">
             <li><a href="index.html">Home</a></li>
             <li><a href="about.html">About</a></li>
             <li><a href="projects.html" class="active">Projects</a></li>
@@ -129,5 +137,7 @@
         </p>
       </div>
     </footer>
+
+    <script src="js/main.js"></script>
   </body>
 </html>

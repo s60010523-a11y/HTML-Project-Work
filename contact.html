@@ -15,8 +15,16 @@
     <header class="site-header">
       <div class="container nav-bar">
         <a href="index.html" class="logo">Elikem<span>.</span></a>
+        <button
+          class="menu-btn"
+          id="menuBtn"
+          aria-label="Open menu"
+          aria-expanded="false"
+        >
+          &#9776;
+        </button>
         <nav>
-          <ul class="nav-links">
+          <ul class="nav-links" id="navLinks">
             <li><a href="index.html">Home</a></li>
             <li><a href="about.html">About</a></li>
             <li><a href="projects.html">Projects</a></li>
@@ -84,15 +92,13 @@
           <ul>
             <li>
               <span class="label">Email</span
-              ><a href="mailto:your.email@example.com"
-                >Email: s60010523@gmail.com</a
-              >
+              ><a href="mailto:your.email@example.com">s60010523@gmail.com</a>
             </li>
             <li><span class="label">Location</span>Kumasi, Ghana</li>
             <li>
               <span class="label">GitHub</span
               ><a href="https://github.com/" target="_blank"
-                >GitHub: github.com/s60010523-a11y</a
+                >github.com/s60010523-a11y</a
               >
             </li>
           </ul>
@@ -115,5 +121,7 @@
         </p>
       </div>
     </footer>
+
+    <script src="js/main.js"></script>
   </body>
 </html>

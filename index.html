@@ -15,8 +15,16 @@
     <header class="site-header">
       <div class="container nav-bar">
         <a href="index.html" class="logo">Elikem<span>.</span></a>
+        <button
+          class="menu-btn"
+          id="menuBtn"
+          aria-label="Open menu"
+          aria-expanded="false"
+        >
+          &#9776;
+        </button>
         <nav>
-          <ul class="nav-links">
+          <ul class="nav-links" id="navLinks">
             <li><a href="index.html" class="active">Home</a></li>
             <li><a href="about.html">About</a></li>
             <li><a href="projects.html">Projects</a></li>
@@ -75,7 +83,10 @@
             <article class="card">
               <span class="card-tag">03</span>
               <h3>JavaScript</h3>
-              <p>Variables, functions, arrays, the DOM and events.</p>
+              <p>
+                Variables, functions, arrays, the DOM and events. Still learning
+                this one!
+              </p>
             </article>
           </div>
         </div>
@@ -106,5 +117,7 @@
         </p>
       </div>
     </footer>
+
+    <script src="js/main.js"></script>
   </body>
 </html>
