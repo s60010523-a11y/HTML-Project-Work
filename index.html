@@ -1,44 +1,113 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Home | Stephen Anornu</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-  <header class="site-header">
-    <div class="container nav-bar">
-      <a href="index.html" class="logo">Stephen<span>.</span></a>
-      <nav>
-        <ul class="nav-links">
-          <li><a href="index.html" class="active">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home | Stephen Elikem Anornu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-bar">
+        <a href="index.html" class="logo">Elikem<span>.</span></a>
+        <nav>
+          <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
 
-  <main class="container page">
-    <h1>Hi, I'm Stephen</h1>
-    <img src="images/profile.svg" alt="Profile picture of Stephen" width="180">
-    <p>I am a Computer Engineering student at KNUST in Kumasi, Ghana. This is my personal website, which I am building as my capstone project for my web class.</p>
+    <main>
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-text">
+            <p class="hello">Hello, I'm</p>
+            <h1>Stephen Elikem Anornu</h1>
+            <p class="tagline">
+              I am a Computer Engineering student at KNUST in Kumasi, Ghana.
+              This is my personal website, which I am building as my project for
+              my web class.
+            </p>
+            <div class="hero-buttons">
+              <a href="about.html" class="btn">More about me</a>
+              <a href="contact.html" class="btn btn-outline">Contact me</a>
+            </div>
+          </div>
+          <div class="hero-img">
+            <img src="images/profile.svg" alt="Profile picture of Stephen" />
+          </div>
+        </div>
+      </section>
 
-    <h2>What I am learning</h2>
-    <ul>
-      <li><strong>HTML</strong> - the structure of a web page</li>
-      <li><strong>CSS</strong> - how to make it look nice</li>
-      <li><strong>JavaScript</strong> - how to make it interactive</li>
-    </ul>
+      <section class="section">
+        <div class="container">
+          <h2 class="section-title">What I'm learning</h2>
+          <p class="section-sub">
+            This semester I did web development. Here's what I have covered
+            so far.
+          </p>
+          <div class="cards">
+            <article class="card">
+              <span class="card-tag">01</span>
+              <h3>HTML</h3>
+              <p>
+                Page structure, semantic elements, links, images, lists, tables
+                and forms.
+              </p>
+            </article>
+            <article class="card">
+              <span class="card-tag">02</span>
+              <h3>CSS</h3>
+              <p>
+                Selectors, colours, the box model, Flexbox, Grid and media
+                queries for phones.
+              </p>
+            </article>
+            <article class="card">
+              <span class="card-tag">03</span>
+              <h3>JavaScript</h3>
+              <p>
+                Variables, functions, arrays, the DOM and events.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
 
-    <p>Want to know more? Read my <a href="about.html" class="inline-link">about page</a> or send me a message on the <a href="contact.html" class="inline-link">contact page</a>.</p>
-  </main>
+      <section class="section section-alt">
+        <div class="container">
+          <h2 class="section-title">Quick facts</h2>
+          <ul class="facts-list">
+            <li><strong>Studying:</strong> BSc Computer Engineering</li>
+            <li><strong>School:</strong> KNUST, Kumasi</li>
+            <li>
+              <strong>Interests:</strong> web development, Tech, Movies
+            </li>
+            <li><strong>Currently:</strong> building this website</li>
+          </ul>
+        </div>
+      </section>
+    </main>
 
-  <footer>
-    <p>&copy; 2026 Stephen Elikem Anornu</p>
-  </footer>
-</body>
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>
+          &copy; <span id="year">2026</span> Stephen Elikem Anornu. Made with
+          HTML, CSS and a bit of JavaScript.
+        </p>
+        <p class="footer-links">
+          <a href="https://github.com/" target="_blank">GitHub</a> &middot;
+          <a href="contact.html">Say hello</a>
+        </p>
+      </div>
+    </footer>
+  </body>
 </html>
