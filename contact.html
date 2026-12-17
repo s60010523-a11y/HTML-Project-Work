@@ -1,61 +1,119 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact | Stephen Elikem Anornu</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-  <header class="site-header">
-    <div class="container nav-bar">
-      <a href="index.html" class="logo">Elikem<span>.</span></a>
-      <nav>
-        <ul class="nav-links">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="contact.html" class="active">Contact</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Stephen Elikem Anornu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-bar">
+        <a href="index.html" class="logo">Elikem<span>.</span></a>
+        <nav>
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
 
-  <main class="container page">
-    <h1>Contact Me</h1>
-    <p>Have a question or want to work on something together? Fill in the form below.</p>
-
-    <form action="#" method="post">
-      <p>
-        <label for="name">Name</label><br>
-        <input type="text" id="name" name="name">
+    <main class="container page">
+      <h1 class="page-title">Contact Me</h1>
+      <p class="page-intro">
+        Got a question, feedback on my site, or an idea for a project? Send me a
+        message and I'll reply as soon as I can.
       </p>
-      <p>
-        <label for="email">Email</label><br>
-        <input type="email" id="email" name="email">
-      </p>
-      <p>
-        <label for="message">Message</label><br>
-        <textarea id="message" name="message" rows="5"></textarea>
-      </p>
-      <button type="submit">Send</button>
-    </form>
 
-    <h2>Other ways to reach me</h2>
-    <ul>
-      <li>Email: s60010523@gmail.com</li>
-        <li>Location: Kumasi, Ghana</li>
-        <li>GitHub: github.com/s60010523-a11y</li>
-    </ul>
-  </main>
+      <div class="contact-wrap">
+        <form class="contact-form" action="#" method="post">
+          <div class="form-group">
+            <label for="name">Your name</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="e.g. Ama Mensah"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="email">Email address</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="you@example.com"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <select id="subject" name="subject" required>
+              <option value="">-- Choose one --</option>
+              <option value="question">General question</option>
+              <option value="project">Project idea</option>
+              <option value="feedback">Feedback on my website</option>
+              <option value="hi">Just saying hi</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="6"
+              maxlength="500"
+              placeholder="Type your message here..."
+              required
+            ></textarea>
+          </div>
+          <button type="submit" class="btn">Send message</button>
+        </form>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>&copy; <span id="year">2026</span> Stephen Elikem Anornu. Made with HTML, CSS and a bit of JavaScript.</p>
-      <p class="footer-links"><a href="https://github.com/" target="_blank">GitHub</a> &middot; <a href="contact.html">Say hello</a></p>
-    </div>
-  </footer>
-</body>
+        <aside class="contact-info">
+          <h2>Other ways to reach me</h2>
+          <ul>
+            <li>
+              <span class="label">Email</span
+              ><a href="mailto:your.email@example.com"
+                >Email: s60010523@gmail.com</a
+              >
+            </li>
+            <li><span class="label">Location</span>Kumasi, Ghana</li>
+            <li>
+              <span class="label">GitHub</span
+              ><a href="https://github.com/" target="_blank"
+                >GitHub: github.com/s60010523-a11y</a
+              >
+            </li>
+          </ul>
+          <p class="note">
+            I usually reply within 3 to 4 days (except during exams!).
+          </p>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>
+          &copy; <span id="year">2026</span> Stephen Elikem Anornu. Made with
+          HTML, CSS and a bit of JavaScript.
+        </p>
+        <p class="footer-links">
+          <a href="https://github.com/" target="_blank">GitHub</a> &middot;
+          <a href="contact.html">Say hello</a>
+        </p>
+      </div>
+    </footer>
+  </body>
 </html>
