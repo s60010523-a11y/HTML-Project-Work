@@ -3,7 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Projects | Stephen Elikem Anornu</title>
+    <meta
+      name="description"
+      content="Personal website of Stephen Elikem Anornu, a Computer Engineering student at KNUST."
+    />
+    <title>Projects | HTML PROJECT WORK</title>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link
       href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
@@ -29,6 +34,7 @@
             <li><a href="about.html">About</a></li>
             <li><a href="projects.html" class="active">Projects</a></li>
             <li><a href="contact.html">Contact</a></li>
+            <li><button class="theme-btn" id="themeBtn">Dark mode</button></li>
           </ul>
         </nav>
       </div>
@@ -41,14 +47,20 @@
         exercises and I kept improving them.
       </p>
 
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="html">HTML &amp; CSS</button>
+        <button class="filter-btn" data-filter="js">JavaScript</button>
+      </div>
+
       <div class="project-grid">
         <article class="project-card" data-category="html">
           <div class="project-top green">HTML &amp; CSS</div>
           <div class="project-body">
-            <h3>About Me page (class work)</h3>
+            <h3>About Me page (class lab)</h3>
             <p>
-              My first full page from the in class. It puts together headings,
-              an image, lists and a simple layout.
+              My first full page from the in-class lab. It puts together
+              headings, an image, lists and a simple layout.
             </p>
             <p class="project-tags"><span>HTML</span><span>CSS</span></p>
             <p class="status">Finished</p>
@@ -102,7 +114,10 @@
           <div class="project-top green">HTML &amp; CSS</div>
           <div class="project-body">
             <h3>Responsive card grid</h3>
-            <p>Practising Flexbox and CSS Grid with a card layout.</p>
+            <p>
+              Practising Flexbox and CSS Grid with a card layout that goes from
+              three columns to one on phones.
+            </p>
             <p class="project-tags"><span>Flexbox</span><span>Grid</span></p>
             <p class="status">Finished</p>
           </div>
@@ -137,6 +152,8 @@
         </p>
       </div>
     </footer>
+
+    <button class="to-top" id="toTop" aria-label="Back to top">&uarr;</button>
 
     <script src="js/main.js"></script>
   </body>

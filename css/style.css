@@ -692,3 +692,180 @@ input:focus, textarea:focus, select:focus {
     display: flex;
   }
 }
+
+/* ----- form validation messages ----- */
+.error {
+  display: block;
+  min-height: 1.2em;
+  margin-top: 4px;
+  color: #d32f2f;
+  font-size: 0.85rem;
+}
+
+.form-group.invalid input,
+.form-group.invalid select,
+.form-group.invalid textarea {
+  border-color: #d32f2f;
+}
+
+.form-group.valid input,
+.form-group.valid select,
+.form-group.valid textarea {
+  border-color: var(--green);
+}
+
+.char-count {
+  float: right;
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.form-msg {
+  display: none;
+  margin: 16px 0 0;
+  padding: 12px 14px;
+  border-radius: 6px;
+}
+
+.form-msg.success {
+  display: block;
+  background: var(--green-light);
+  color: var(--tag-text);
+  border: 1px solid #a5d6a7;
+}
+
+/* ----- dark mode -----
+   main.js adds the "dark" class to the body,
+   so I only need to change the variables here */
+body.dark {
+  --text: #e3ece5;
+  --muted: #a3b3a8;
+  --heading: #81c784;
+  --tag-text: #a5d6a7;
+  --blue: #64b5f6;
+  --blue-dark: #90caf9;
+  --bg: #111a14;
+  --bg-alt: #17221b;
+  --card: #1c2820;
+  --border: #2d3d32;
+  --green-light: #1f3326;
+}
+
+body {
+  transition: background 0.3s, color 0.3s;
+}
+
+.theme-btn {
+  background: transparent;
+  color: var(--white);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 6px;
+  padding: 6px 14px;
+  margin-left: 8px;
+  font-family: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.theme-btn:hover {
+  background: var(--green-dark);
+}
+
+/* ----- project filter buttons ----- */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.filter-btn {
+  background: var(--card);
+  color: var(--text);
+  border: 2px solid var(--green);
+  border-radius: 20px;
+  padding: 6px 18px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background: var(--green);
+  color: var(--white);
+}
+
+.project-card.hide {
+  display: none;
+}
+
+@media (max-width: 700px) {
+  .theme-btn {
+    margin: 6px 0 0;
+    width: 100%;
+  }
+}
+
+/* ----- small extras ----- */
+.card,
+.project-card {
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover,
+.project-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* fun fact box on the home page */
+.fun-fact {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 30px;
+  padding: 20px 24px;
+  background: var(--card);
+  border: 2px dashed var(--green);
+  border-radius: 10px;
+}
+
+.fun-fact p {
+  margin: 0;
+  flex: 1;
+  min-width: 200px;
+}
+
+.btn-small {
+  padding: 8px 16px;
+  font-size: 0.9rem;
+}
+
+/* back to top button */
+.to-top {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  width: 44px;
+  height: 44px;
+  display: none;
+  background: var(--blue-dark);
+  color: #ffffff;
+  border: none;
+  border-radius: 50%;
+  font-size: 1.2rem;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.to-top.show {
+  display: block;
+}
+
+body.dark .to-top {
+  background: #1e88e5;
+}

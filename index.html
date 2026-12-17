@@ -3,7 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Home | Stephen Elikem Anornu</title>
+    <meta
+      name="description"
+      content="Personal website of Stephen Elikem Anornu, a Computer Engineering student at KNUST."
+    />
+    <title>Home | HTML PROJECT WORK</title>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link
       href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
@@ -29,6 +34,7 @@
             <li><a href="about.html">About</a></li>
             <li><a href="projects.html">Projects</a></li>
             <li><a href="contact.html">Contact</a></li>
+            <li><button class="theme-btn" id="themeBtn">Dark mode</button></li>
           </ul>
         </nav>
       </div>
@@ -42,16 +48,18 @@
             <h1>Stephen Elikem Anornu</h1>
             <p class="tagline">
               I am a Computer Engineering student at KNUST in Kumasi, Ghana.
-              This is my personal website, which I am building as my project for
-              my web class.
+              This is my personal website, which I built as my project for my
+              web development class.
             </p>
             <div class="hero-buttons">
               <a href="about.html" class="btn">More about me</a>
-              <a href="contact.html" class="btn btn-outline">Contact me</a>
+              <a href="projects.html" class="btn btn-outline"
+                >See my projects</a
+              >
             </div>
           </div>
           <div class="hero-img">
-            <img src="images/profile.svg" alt="Profile picture of Stephen" />
+            <img src="images/profile.svg" alt="Profile picture of Elikem" />
           </div>
         </div>
       </section>
@@ -84,8 +92,7 @@
               <span class="card-tag">03</span>
               <h3>JavaScript</h3>
               <p>
-                Variables, functions, arrays, the DOM and events. Still learning
-                this one!
+                Variables, functions, arrays, the DOM, events and localStorage.
               </p>
             </article>
           </div>
@@ -99,8 +106,15 @@
             <li><strong>Studying:</strong> BSc Computer Engineering</li>
             <li><strong>School:</strong> KNUST, Kumasi</li>
             <li><strong>Interests:</strong> web development, Tech, Movies</li>
-            <li><strong>Currently:</strong> building this website</li>
+            <li><strong>Currently:</strong> learning more JavaScript</li>
           </ul>
+
+          <div class="fun-fact">
+            <p id="factText">Click the button to get a random fact about me.</p>
+            <button class="btn btn-small" id="factBtn">
+              Tell me something
+            </button>
+          </div>
         </div>
       </section>
     </main>
@@ -117,6 +131,8 @@
         </p>
       </div>
     </footer>
+
+    <button class="to-top" id="toTop" aria-label="Back to top">&uarr;</button>
 
     <script src="js/main.js"></script>
   </body>
